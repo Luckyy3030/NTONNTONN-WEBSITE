@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Ntonnton Kota Shop</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        nav a { margin-right: 15px; text-decoration: none; font-weight: bold; color: #333; }
+        input, select { padding: 5px; margin: 5px 0; width: 200px; }
+        .confirmation { color: green; font-weight: bold; margin-top: 20px; display: none; }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a href="register.html">Register</a>
+            <a href="inquiries.html">Inquiries</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="team.html">Team</a>
+            <a href="book.html">Book Online</a>
+        </nav>
+    </header>
+
+    <h1>Registration Form</h1>
+    <form id="registrationForm">
+        <label>Name:</label><br>
+        <input type="text" name="name" required><br>
+
+        <label>Surname:</label><br>
+        <input type="text" name="surname" required><br>
+
+        <label>City:</label><br>
+        <select name="city" required>
+            <option value="">--Select--</option>
+            <option>Durban</option>
+            <option>Cape Town</option>
+            <option>Polokwane</option>
+            <option>Johannesburg</option>
+            <option>Mbombela</option>
+        </select><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female" required> Female <br><br>
+
+        <input type="submit" value="Register">
+    </form>
+
+    <div id="confirmation" class="confirmation">
+        ✅ Thank you for registering! We have received your details.
+    </div>
+
+    <script>
+        const form = document.getElementById('registrationForm');
+        const confirmation = document.getElementById('confirmation');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault(); // Prevent page reload
+            form.style.display = 'none'; // Hide the form
+            confirmation.style.display = 'block'; // Show confirmation
+        });
+    </script>
+</body>
+</html>

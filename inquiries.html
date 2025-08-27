@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inquiries - Ntonnton Kota Shop</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        nav a { margin-right: 15px; text-decoration: none; font-weight: bold; color: #333; }
+        input, textarea { padding: 5px; margin: 5px 0; width: 300px; }
+        .confirmation { color: green; font-weight: bold; margin-top: 20px; display: none; }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a href="register.html">Register</a>
+            <a href="inquiries.html">Inquiries</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="team.html">Team</a>
+            <a href="book.html">Book Online</a>
+        </nav>
+    </header>
+
+    <h1>Inquiries</h1>
+    <form id="inquiryForm">
+        <label>Your Name:</label><br>
+        <input type="text" name="name" required><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br>
+
+        <label>Inquiry:</label><br>
+        <textarea name="inquiry" rows="5" required></textarea><br>
+
+        <input type="submit" value="Send Inquiry">
+    </form>
+
+    <div id="confirmation" class="confirmation">
+        ✅ Thank you! Your inquiry has been sent. We will respond shortly.
+    </div>
+
+    <script>
+        const form = document.getElementById('inquiryForm');
+        const confirmation = document.getElementById('confirmation');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault(); // Prevent page reload
+            form.style.display = 'none'; // Hide the form
+            confirmation.style.display = 'block'; // Show confirmation
+        });
+    </script>
+</body>
+</html>
